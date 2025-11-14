@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Temperamentos Interactivos</title>
+
+<style>
+body {
+  font-family: Arial;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+  padding-top: 30px;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.temperamento {
+  position: relative;
+  width: 230px;
+  height: 260px;
+  padding: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  color: black;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.temperamento:hover {
+  transform: scale(1.06);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+.temperamento h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.icono {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+/* Capa que contiene la descripción oculta */
+.capa-desc {
+  position: absolute;
+  inset: 0;
+  padding: 20px;
+  background-color: rgba(255,255,255,0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+  box-sizing: border-box;
+}
+
+.temperamento:hover .capa-desc {
+  opacity: 1;
+}
+
+.capa-desc p {
+  font-size: 15px;
+  line-height: 1.4;
+  margin: 0;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+  <h2>Tipos de temperamento</h2>
+  <p>Pasa el cursor sobre cada recuadro para descubrir el significado de cada temperamento.</p>
+
+Frank Reynaldo Grullon Lora 
+
+
+100062317
+
+
+  <div class="grid">
+
+    <!-- Sanguíneo -->
+    <div class="temperamento" style="background-color:#ff9999;">
+      <h3>Sanguíneo</h3>
+      <div class="icono">☀️</div>
+      <p>Coloca el cursor para ver la descripción.</p>
+
+      <div class="capa-desc">
+        <p>
+          Persona sociable, entusiasta y expresiva. Disfruta la interacción con los demás, se adapta con facilidad y suele transmitir energía y optimismo.
+        </p>
+      </div>
+    </div>
+
+    <!-- Flemático -->
+    <div class="temperamento" style="background-color:#b3d9ff;">
+      <h3>Flemático</h3>
+      <div class="icono">🌙</div>
+      <p>Coloca el cursor para ver la descripción.</p>
+
+      <div class="capa-desc">
+        <p>
+          Individuo calmado, paciente y equilibrado. Prefiere ambientes tranquilos, evita el conflicto y valora la estabilidad en sus relaciones.
+        </p>
+      </div>
+    </div>
+
+    <!-- Colérico -->
+    <div class="temperamento" style="background-color:#ffcc66;">
+      <h3>Colérico</h3>
+      <div class="icono">🔥</div>
+      <p>Coloca el cursor para ver la descripción.</p>
+
+      <div class="capa-desc">
+        <p>
+          Temperamento decidido, enérgico y orientado a metas. Suele asumir el liderazgo, tomar decisiones rápidas y mantener alta determinación.
+        </p>
+      </div>
+    </div>
+
+    <!-- Melancólico -->
+    <div class="temperamento" style="background-color:#d9b3ff;">
+      <h3>Melancólico</h3>
+      <div class="icono">🌧️</div>
+      <p>Coloca el cursor para ver la descripción.</p>
+
+      <div class="capa-desc">
+        <p>
+          Persona analítica, sensible y perfeccionista. Le importa el detalle, la organización y la profundidad emocional en lo que piensa y hace.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
